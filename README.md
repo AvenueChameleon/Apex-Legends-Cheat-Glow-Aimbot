@@ -26,4 +26,4 @@
 To get the latest version of the software, including up-to-date binaries and patch notes, please visit the official download page:
 
 👉 **[Download from Releases](../../releases)**
-                                                                                  
+                                                                                   
